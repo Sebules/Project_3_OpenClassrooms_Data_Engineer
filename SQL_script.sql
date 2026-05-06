@@ -30,7 +30,6 @@ CREATE TABLE geolocalisation (
                 id_codedep_codecommune VARCHAR NOT NULL,
                 latitude REAL,
                 longitude REAL,
-                nom_commune VARCHAR NOT NULL,
                 CONSTRAINT latitude_longitude_pk PRIMARY KEY (id_codedep_codecommune)
 );
 
@@ -38,7 +37,6 @@ CREATE TABLE geolocalisation (
 CREATE TABLE population (
                 id_codedep_codecommune VARCHAR NOT NULL,
                 population_total INTEGER,
-                nom_commune VARCHAR NOT NULL,
                 CONSTRAINT population_pk PRIMARY KEY (id_codedep_codecommune)
 );
 
