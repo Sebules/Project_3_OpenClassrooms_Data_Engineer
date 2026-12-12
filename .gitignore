@@ -1,0 +1,16 @@
+*.pdf
+*.zip
+.env
+.python-version
+.venv/
+.virtual_documents/
+anaconda_projects/
+.ipynb_ckeckpoints/
+main.py
+Schema_a_completer.jpg
+sql archi exo.architect~
+SQL-Power-Architect-Setup-Windows-1.0.9/
+Template_dico_données+(2)+(1).xlsx
+Présentation_P5+DA.pptx
+uv.lock
+pyproject.toml
